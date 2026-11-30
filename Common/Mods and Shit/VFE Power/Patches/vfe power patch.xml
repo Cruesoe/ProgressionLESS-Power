@@ -44,4 +44,20 @@
     </researchPrerequisites>
   </value>
 </Operation>
+
+<Operation Class="PatchOperationReplace">
+  <xpath>Defs/ThingDef[defName="VFE_PortableChemfuelPoweredGenerator"]/researchPrerequisites</xpath>
+  <value>
+    <researchPrerequisites>
+      <li>Ferny_ChemfuelPoweredGenerator</li>
+    </researchPrerequisites>
+  </value>
+</Operation>
+
+<Operation Class="PatchOperationAdd">
+  <xpath>Defs/ResearchProjectDef[defName="VFE_IndustrialGenerators"]/prerequisites</xpath>
+  <value>
+    <li>Ferny_ChemfuelPoweredGenerator</li>
+  </value>
+</Operation>
 </Patch>
