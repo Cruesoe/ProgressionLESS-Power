@@ -15,6 +15,8 @@
     <li IfModActive="sarg.alphaanimals">Common/Mods and Shit/Alpha Animals</li>
     <li IfModActive="zal.hamsterwheelgenerator">Common/Mods and Shit/Hamster Wheel Generator</li>
     <li IfModActive="flashpoint55.humanpowergeneratormod">Common/Mods and Shit/Human Power Generator Mod</li>
+    <li IfModActive="tw.is.industrialismstyle">Common/Mods and Shit/Industrialism Style</li>
+    <li IfModActive="ferny.progressionfurniture,cruesoe.progressionlessfurniture" IfModActiveAll="tw.is.industrialismstyle">Common/Mods and Shit/Industrialism Style - Progression Furniture</li>
   </v1.6>
   <v1.7>
     <li>/</li>
@@ -31,5 +33,7 @@
     <li IfModActive="sarg.alphaanimals">Common/Mods and Shit/Alpha Animals</li>
     <li IfModActive="zal.hamsterwheelgenerator">Common/Mods and Shit/Hamster Wheel Generator</li>
     <li IfModActive="flashpoint55.humanpowergeneratormod">Common/Mods and Shit/Human Power Generator Mod</li>
+    <li IfModActive="tw.is.industrialismstyle">Common/Mods and Shit/Industrialism Style</li>
+    <li IfModActive="ferny.progressionfurniture,cruesoe.progressionlessfurniture" IfModActiveAll="tw.is.industrialismstyle">Common/Mods and Shit/Industrialism Style - Progression Furniture</li>
   </v1.7>
 </loadFolders>

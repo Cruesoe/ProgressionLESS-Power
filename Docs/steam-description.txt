@@ -9,7 +9,7 @@
 [/list]
 
 [h2]Why "LESS"?[/h2]
-Progression: Power adds up to [b]22 research projects[/b] depending on your mods. This fork cuts that to [b]at most 6[/b]:
+Progression: Power adds up to [b]23 research projects[/b] depending on your mods. This fork cuts that to [b]at most 6[/b]:
 [list]
 [*][b]Fueled generators[/b] (Industrial): chemfuel generator, and gas generator with VE Helixien Gas
 [*][b]Wind power[/b] (Industrial): wind turbine, and windmill with VFE Settlers
@@ -21,6 +21,7 @@ Progression: Power adds up to [b]22 research projects[/b] depending on your mods
 Everything else unlocks with the research it already builds on:
 [list]
 [*]Power switch, power poles, wall connectors and pole lamps: [b]Electricity[/b]
+[*]Backup lamp (Industrialism Style): [b]Electricity[/b], or [b]Electric lights[/b] with Progression: Furniture or ProgressionLESS: Furniture
 [*]Advanced wind turbine, solar, watermill and geothermal generators: VFE Power's [b]Advanced power sources[/b], which ferny's version left empty
 [/list]
 Everything stays in the same era, and still needs the other research it did before.
@@ -38,6 +39,7 @@ Supports:
 [*]Hamster Wheel Generator (Continued)
 [*]Human Power Generator Mod
 [*]Ancient Urban Ruins
+[*]Industrialism Style
 [/list]
 
 [b]Replaces the original. Don't use both.[/b]
