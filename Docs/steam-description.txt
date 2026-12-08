@@ -13,7 +13,7 @@ Progression: Power adds up to [b]23 research projects[/b] depending on your mods
 [list]
 [*][b]Fueled generators[/b] (Industrial): chemfuel generator, and gas generator with VE Helixien Gas
 [*][b]Wind power[/b] (Industrial): wind turbine, and windmill with VFE Settlers
-[*][b]Turbines[/b] (Industrial, with Appliances Expanded): wood-fired, chemfuel and gas turbines
+[*][b]Turbines[/b] (Industrial, with Appliances Expanded): wood-fired, chemfuel and gas turbines; with VFE Power it also needs [b]Industrial generators[/b]
 [*][b]Logic circuits[/b] (Industrial, with Logic Switch): power crossing, signal timer, time sensor and motion sensor
 [*][b]Gel batteries[/b] (Industrial, with Alpha Animals): blue gel battery, hexagel battery and hexagel core reactor
 [*][b]Muscle-powered generators[/b] (Industrial, with Hamster Wheel Generator or Human Power Generator): human hamster wheel and bicycle generator
@@ -32,7 +32,7 @@ Supports:
 [*]Vanilla Furniture Expanded - Power
 [*]Vanilla Factions Expanded - Settlers
 [*]Vanilla Helixien Gas Expanded
-[*]Appliances Expanded
+[*]Appliances Expanded (or its Continued version)
 [*]Logic Switch
 [*]Alpha Animals
 [*]Power Poles and Power Poles Extended
